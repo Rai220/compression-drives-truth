@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this repository or its results in your research, please cite the following paper."
+title: "Truth as a Compression Artifact in Language Model Training"
+type: software
+authors:
+  - family-names: Krestnikov
+    given-names: Konstantin
+repository-code: "https://github.com/Rai220/compression-drives-truth"
+license: MIT
+preferred-citation:
+  type: conference-paper
+  title: "Truth as a Compression Artifact in Language Model Training"
+  authors:
+    - family-names: Krestnikov
+      given-names: Konstantin
+  collection-title: "Advances in Neural Information Processing Systems (NeurIPS)"
+  year: 2026
+  status: in-press
+  url: "https://arxiv.org/abs/2603.11749v4"
+  notes: "Accepted at NeurIPS 2026; arXiv:2603.11749v4."
