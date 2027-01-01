@@ -186,6 +186,8 @@ scripts/                   experiment runners
 
 ## Reproducing
 
+Community-retrained checkpoints (not the original training weights): [Table 1 reproductions on Hugging Face](https://huggingface.co/collections/krestnikov/compression-drives-truth-table-1-reproductions).
+
 ```bash
 # core denoising (GPU, Modal.com)
 python modal_run.py
